@@ -3,52 +3,25 @@
 
 
 
-## Problem Statement
+### Problem Statement
 
-In this project, I investigated the root cause of a noticeable revenue drop during 2017 and 2018 by analyzing key business KPIs including:
+In this project, I investigated the root cause of a noticeable revenue drop during 2017 and 2018 by analyzing key business
 
-Revenue
+The goal was to understand whether the revenue decline was due to reduced sales volume, high costs, low pricing, or changes in product performance and identify
 
-Profit
-
-Cost
-
-Quantity Sold
-
-Number of Orders
-
-
-The goal was to understand whether the revenue decline was due to reduced sales volume, high costs, low pricing, or changes in product performance.
-
-🔍 Key Insights & Approach:
-
-Built dynamic visuals to track:
-
-Revenue Over Time
-
-Revenue by Region, Channel, Promotion, and Category
+Top year 
+Top Region
+Top Channel
+Top Promotion
+Top Category
 
 YoY Revenue Comparison to identify specific years or months with a drop
-
 
 Created conditional color formatting to highlight revenue drop zones (in red)
 
 Used Drill-Through Analysis to go from overall decline → region → country → channel → product level, enabling detailed investigation into where exactly the drop happened
 
 Applied Tooltips to instantly show the percentage distribution of Revenue, Profit, and Cost, plus the top-selling product and months with highest and lowest revenue
-
-
-🎯 Impact: This analysis allowed the business to distinguish between harmful and acceptable revenue drops (e.g., low revenue but high profit or low cost is still a positive scenario). It also supported making strategic decisions about pricing, promotion, and product focus for future improvement
-
-
-Actions & Business Recommendations
-
-For products that didn’t perform well in sales, I considered bundling them with high-performing promotional products to increase their exposure and drive sales. I conducted a product analysis to determine whether pricing was a barrier — for example, whether the product was priced too high compared to its perceived value.
-
-I also evaluated the sales team's approach, questioning whether ineffective communication with customers might have contributed to the poor performance. Additionally, I analyzed stock levels and timing, checking whether the product was available in sufficient quantity during the peak months of demand.
-
-Finally, I examined potential issues with marketing efforts, such as lack of visibility or improper targeting, which could also explain the low sales figures.
-
 
 ### Steps followed 
 
